@@ -146,6 +146,16 @@ def import_words(words_list):
 
 # New words to import
 NEW_WORDS = [
+    ("against", "gegen", "[əˈɡenst]"),
+    ("to buy", "kaufen", "[baɪ]"),
+    ("to give", "geben", "[ɡɪv]"),
+    ("information (about/on)", "die Information(en) (über)", "[ˌɪnfəˈmeɪʃn]"),
+    ("concert", "das Konzert", "[ˈkɒnsət]"),
+    ("exam", "die Prüfung", "[ɪɡˈzæm]"),
+    ("loud", "laut", "[laʊd]"),
+    ("I'm finished", "Ich bin fertig", "[ˈfɪnɪʃt]"),
+    ("polite", "höflich", "[pəˈlaɪt]"),
+    ("scene", "die Szene", "[siːn]"),
     ("Excuse me", "Entschuldigung", "[ɪkˈskjuːz miː]"),
     ("next week", "nächste Woche", "[nekst wiːk]"),
     ("these", "diese; die (hier)", "[ðiːz]"),
